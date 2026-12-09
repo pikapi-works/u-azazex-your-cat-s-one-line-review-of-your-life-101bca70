@@ -13,6 +13,12 @@ closing split, excellent staff / hopeless roommate, is the quotable
 verdict and it arrives in the final words where it hits hardest.
 Revision note: length checked, output byte-identical to entry.txt.
 Re-verified in submission pass.
+Submission-pass note: two stars was chosen over one because a
+cat who truly hated the arrangement would not bother reviewing
+it; the grudging credit for the bigger box makes the chair and
+food charges funnier. The staff/roommate split also gives the
+line a quotable ending that survives being read out of context.
+Final check: output bytes unchanged after this note was added.
 """
 from pathlib import Path
 
